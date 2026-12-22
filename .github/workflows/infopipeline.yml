@@ -7,4 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: generate information
-        run: echo "${{toJSON(github.repository)}}"
+        run: |
+          echo "${{toJSON(github.repository)}}"
+          echo "$hostname"
+          echo "$(cat /etc/os-release)"
