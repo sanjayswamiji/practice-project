@@ -9,5 +9,5 @@ jobs:
       - name: generate information
         run: |
           echo "${{toJSON(github.repository)}}"
-          echo "$hostname"
+          echo "$(hostname)"
           echo "$(cat /etc/os-release)"
