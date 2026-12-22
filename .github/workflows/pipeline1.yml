@@ -1,6 +1,6 @@
 name: Pipeline1-all-combined
 
-on: push
+on: workflow_dispatched
 
 jobs:
   deploy-job:
