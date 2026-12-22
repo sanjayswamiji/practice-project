@@ -1,0 +1,13 @@
+name: test,lint and deploy 
+on: push
+deploy-job
+  runs-on: ubuntu-latest
+  steps:
+    - name: checkout code
+      run: actions/checkout@v3
+
+    - name: test the code
+      run: npm run test
+      
+    - name: deploy the code
+      cmd: echo "deploying code"
