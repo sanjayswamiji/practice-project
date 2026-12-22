@@ -10,7 +10,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: test the code
-        run: npm run test
+        run: run test
 
       - name: deploy the code
         run: echo "deploying code"
