@@ -1,0 +1,10 @@
+name: generate info
+on:
+  - push
+  - workflow_dispatch
+jobs:
+  info-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: generate information
+        run: echo "${{toJSON(github.event)}}"
