@@ -1,3 +1,7 @@
+.github/workflows/pipeline1.yml
+.github/workflows/pipeline2.yml
+
+
 # Logs
 logs
 *.log
